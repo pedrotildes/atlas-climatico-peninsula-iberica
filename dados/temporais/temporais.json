@@ -1,0 +1,1474 @@
+{
+ "anos": [
+  1979,
+  2025
+ ],
+ "referencia": [
+  1991,
+  2020
+ ],
+ "limiares": [
+  70,
+  90
+ ],
+ "percentil": 98,
+ "area_temporal": 0.15,
+ "celulas": 994,
+ "clima": {
+  "rjmax": {
+   "media": 90.8,
+   "q05_q50_q95": [
+    80.5,
+    89.0,
+    107.2
+   ]
+  },
+  "rjp98": {
+   "media": 70.4,
+   "q05_q50_q95": [
+    61.0,
+    69.7,
+    84.6
+   ]
+  },
+  "rjd70": {
+   "media": 8.8,
+   "q05_q50_q95": [
+    2.6,
+    7.1,
+    22.0
+   ]
+  },
+  "rjd90": {
+   "media": 1.2,
+   "q05_q50_q95": [
+    0.1,
+    0.6,
+    4.5
+   ]
+  },
+  "meses_d70": [
+   1.36,
+   1.33,
+   1.36,
+   0.74,
+   0.33,
+   0.12,
+   0.06,
+   0.07,
+   0.22,
+   0.89,
+   0.94,
+   1.39
+  ]
+ },
+ "retorno": {
+  "k_mediana": 0.097,
+  "T10": {
+   "media": 104.8,
+   "q05_q50_q95": [
+    90.9,
+    103.1,
+    123.4
+   ]
+  },
+  "T50": {
+   "media": 116.3,
+   "q05_q50_q95": [
+    98.8,
+    114.6,
+    138.6
+   ]
+  }
+ },
+ "epoca": {
+  "estacoes": [
+   53.3,
+   20.8,
+   0.9,
+   25.0
+  ],
+  "meses": [
+   55.8,
+   11.6,
+   0.5,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   32.1
+  ],
+  "concentracao": 0.62
+ },
+ "temporais": [
+  {
+   "id": 1,
+   "data": "1981-12-30",
+   "rotulo": "30 de dezembro de 1981",
+   "janela": [
+    "1981-12-28",
+    "1981-12-30"
+   ],
+   "severidade": 175.55,
+   "maximo": 155.0,
+   "onde": [
+    40.25,
+    -5.75
+   ],
+   "media": 100.0,
+   "area98": 88.9,
+   "area90": 72.9,
+   "area120": 14.6,
+   "leste": 2.0,
+   "depressao": {
+    "valor": 972,
+    "onde": [
+     43.0,
+     -8.0
+    ],
+    "distancia": 0
+   }
+  },
+  {
+   "id": 2,
+   "data": "2019-12-19",
+   "rotulo": "19 de dezembro de 2019",
+   "janela": [
+    "2019-12-19",
+    "2019-12-21"
+   ],
+   "severidade": 135.5,
+   "maximo": 146.0,
+   "onde": [
+    42.25,
+    -3.0
+   ],
+   "media": 101.0,
+   "area98": 96.1,
+   "area90": 78.2,
+   "area120": 11.6,
+   "leste": 5.0,
+   "depressao": {
+    "valor": 970,
+    "onde": [
+     52.0,
+     -25.0
+    ],
+    "distancia": 1540
+   }
+  },
+  {
+   "id": 3,
+   "data": "1989-02-25",
+   "rotulo": "25 de fevereiro de 1989",
+   "janela": [
+    "1989-02-24",
+    "1989-02-26"
+   ],
+   "severidade": 126.65,
+   "maximo": 150.0,
+   "onde": [
+    41.0,
+    -4.0
+   ],
+   "media": 101.0,
+   "area98": 99.3,
+   "area90": 70.4,
+   "area120": 13.5,
+   "leste": 17.0,
+   "depressao": {
+    "valor": 952,
+    "onde": [
+     50.0,
+     -3.0
+    ],
+    "distancia": 740
+   }
+  },
+  {
+   "id": 4,
+   "data": "1997-11-06",
+   "rotulo": "6 de novembro de 1997",
+   "janela": [
+    "1997-11-04",
+    "1997-11-06"
+   ],
+   "severidade": 123.4,
+   "maximo": 144.0,
+   "onde": [
+    37.0,
+    -3.25
+   ],
+   "media": 83.0,
+   "area98": 64.0,
+   "area90": 38.1,
+   "area120": 7.5,
+   "leste": 3.0,
+   "depressao": {
+    "valor": 982,
+    "onde": [
+     43.0,
+     2.0
+    ],
+    "distancia": 70
+   }
+  },
+  {
+   "id": 5,
+   "data": "2009-01-24",
+   "rotulo": "24 de janeiro de 2009",
+   "janela": [
+    "2009-01-23",
+    "2009-01-25"
+   ],
+   "severidade": 109.31,
+   "maximo": 166.0,
+   "onde": [
+    43.5,
+    -7.75
+   ],
+   "media": 97.0,
+   "area98": 94.2,
+   "area90": 57.3,
+   "area120": 15.6,
+   "leste": 25.0,
+   "depressao": {
+    "valor": 979,
+    "onde": [
+     46.0,
+     3.0
+    ],
+    "distancia": 390
+   }
+  },
+  {
+   "id": 6,
+   "data": "1982-11-07",
+   "rotulo": "7 de novembro de 1982",
+   "janela": [
+    "1982-11-06",
+    "1982-11-08"
+   ],
+   "severidade": 84.18,
+   "maximo": 149.0,
+   "onde": [
+    42.75,
+    0.75
+   ],
+   "media": 95.0,
+   "area98": 93.9,
+   "area90": 68.6,
+   "area120": 2.3,
+   "leste": 14.0,
+   "depressao": {
+    "valor": 958,
+    "onde": [
+     43.0,
+     -13.0
+    ],
+    "distancia": 300
+   }
+  },
+  {
+   "id": 7,
+   "data": "2010-02-27",
+   "rotulo": "27 de fevereiro de 2010",
+   "janela": [
+    "2010-02-25",
+    "2010-02-27"
+   ],
+   "severidade": 82.34,
+   "maximo": 148.0,
+   "onde": [
+    43.0,
+    -4.75
+   ],
+   "media": 91.0,
+   "area98": 83.4,
+   "area90": 51.3,
+   "area120": 8.8,
+   "leste": 2.0,
+   "depressao": {
+    "valor": 974,
+    "onde": [
+     41.0,
+     -11.0
+    ],
+    "distancia": 200
+   }
+  },
+  {
+   "id": 8,
+   "data": "2017-12-11",
+   "rotulo": "11 de dezembro de 2017",
+   "janela": [
+    "2017-12-09",
+    "2017-12-11"
+   ],
+   "severidade": 67.35,
+   "maximo": 138.0,
+   "onde": [
+    37.0,
+    -3.25
+   ],
+   "media": 91.0,
+   "area98": 86.5,
+   "area90": 63.3,
+   "area120": 3.1,
+   "leste": 5.0,
+   "depressao": {
+    "valor": 968,
+    "onde": [
+     49.0,
+     1.0
+    ],
+    "distancia": 670
+   }
+  },
+  {
+   "id": 9,
+   "data": "2009-12-23",
+   "rotulo": "23 de dezembro de 2009",
+   "janela": [
+    "2009-12-22",
+    "2009-12-24"
+   ],
+   "severidade": 66.84,
+   "maximo": 134.0,
+   "onde": [
+    37.25,
+    -7.75
+   ],
+   "media": 84.0,
+   "area98": 77.0,
+   "area90": 37.3,
+   "area120": 1.9,
+   "leste": 1.0,
+   "depressao": {
+    "valor": 986,
+    "onde": [
+     42.0,
+     -3.0
+    ],
+    "distancia": 0
+   }
+  },
+  {
+   "id": 10,
+   "data": "1989-12-16",
+   "rotulo": "16 de dezembro de 1989",
+   "janela": [
+    "1989-12-16",
+    "1989-12-18"
+   ],
+   "severidade": 55.97,
+   "maximo": 146.0,
+   "onde": [
+    43.0,
+    -4.75
+   ],
+   "media": 90.0,
+   "area98": 84.8,
+   "area90": 47.7,
+   "area120": 7.7,
+   "leste": 3.0,
+   "depressao": {
+    "valor": 938,
+    "onde": [
+     50.0,
+     -15.0
+    ],
+    "distancia": 890
+   }
+  },
+  {
+   "id": 11,
+   "data": "2000-12-07",
+   "rotulo": "7 de dezembro de 2000",
+   "janela": [
+    "2000-12-05",
+    "2000-12-07"
+   ],
+   "severidade": 51.32,
+   "maximo": 137.0,
+   "onde": [
+    42.0,
+    -8.25
+   ],
+   "media": 84.0,
+   "area98": 76.1,
+   "area90": 46.5,
+   "area120": 2.6,
+   "leste": 1.0,
+   "depressao": {
+    "valor": 976,
+    "onde": [
+     47.0,
+     -8.0
+    ],
+    "distancia": 390
+   }
+  },
+  {
+   "id": 12,
+   "data": "2023-10-19",
+   "rotulo": "19 de outubro de 2023",
+   "janela": [
+    "2023-10-17",
+    "2023-10-19"
+   ],
+   "severidade": 51.0,
+   "maximo": 124.0,
+   "onde": [
+    40.25,
+    -5.75
+   ],
+   "media": 86.0,
+   "area98": 85.7,
+   "area90": 43.1,
+   "area120": 0.2,
+   "leste": 3.0,
+   "depressao": {
+    "valor": 968,
+    "onde": [
+     49.0,
+     -13.0
+    ],
+    "distancia": 710
+   }
+  },
+  {
+   "id": 13,
+   "data": "1984-10-04",
+   "rotulo": "4 de outubro de 1984",
+   "janela": [
+    "1984-10-03",
+    "1984-10-05"
+   ],
+   "severidade": 49.15,
+   "maximo": 141.0,
+   "onde": [
+    43.25,
+    -6.75
+   ],
+   "media": 91.0,
+   "area98": 95.8,
+   "area90": 44.6,
+   "area120": 8.7,
+   "leste": 8.0,
+   "depressao": {
+    "valor": 972,
+    "onde": [
+     45.0,
+     -5.0
+    ],
+    "distancia": 170
+   }
+  },
+  {
+   "id": 14,
+   "data": "1979-02-14",
+   "rotulo": "14 de fevereiro de 1979",
+   "janela": [
+    "1979-02-12",
+    "1979-02-14"
+   ],
+   "severidade": 44.81,
+   "maximo": 113.0,
+   "onde": [
+    40.75,
+    -8.25
+   ],
+   "media": 88.0,
+   "area98": 92.4,
+   "area90": 47.4,
+   "area120": 0.0,
+   "leste": 6.0,
+   "depressao": {
+    "valor": 989,
+    "onde": [
+     45.0,
+     -8.0
+    ],
+    "distancia": 170
+   }
+  },
+  {
+   "id": 15,
+   "data": "2013-12-24",
+   "rotulo": "24 de dezembro de 2013",
+   "janela": [
+    "2013-12-24",
+    "2013-12-26"
+   ],
+   "severidade": 44.0,
+   "maximo": 139.0,
+   "onde": [
+    43.25,
+    -6.5
+   ],
+   "media": 90.0,
+   "area98": 91.7,
+   "area90": 50.9,
+   "area120": 2.4,
+   "leste": 2.0,
+   "depressao": {
+    "valor": 930,
+    "onde": [
+     59.0,
+     -8.0
+    ],
+    "distancia": 1720
+   }
+  }
+ ],
+ "notaveis": {
+  "1984-10-04": {
+   "posicao": 13,
+   "de": 1797,
+   "data": "1984-10-04",
+   "rotulo": "4 de outubro de 1984",
+   "janela": [
+    "1984-10-03",
+    "1984-10-05"
+   ],
+   "severidade": 49.15,
+   "maximo": 141.0,
+   "onde": [
+    43.25,
+    -6.75
+   ],
+   "media": 91.0,
+   "area98": 95.8,
+   "area90": 44.6,
+   "area120": 8.7,
+   "leste": 8.0
+  },
+  "1999-12-27": {
+   "posicao": 69,
+   "de": 1797,
+   "data": "1999-12-27",
+   "rotulo": "27 de dezembro de 1999",
+   "janela": [
+    "1999-12-26",
+    "1999-12-28"
+   ],
+   "severidade": 8.71,
+   "maximo": 131.0,
+   "onde": [
+    43.5,
+    -6.75
+   ],
+   "media": 73.0,
+   "area98": 56.6,
+   "area90": 21.3,
+   "area120": 1.2,
+   "leste": 30.0
+  },
+  "2013-01-19": {
+   "posicao": 17,
+   "de": 1797,
+   "data": "2013-01-19",
+   "rotulo": "19 de janeiro de 2013",
+   "janela": [
+    "2013-01-18",
+    "2013-01-20"
+   ],
+   "severidade": 39.62,
+   "maximo": 127.0,
+   "onde": [
+    39.75,
+    -9.0
+   ],
+   "media": 83.0,
+   "area98": 75.9,
+   "area90": 29.6,
+   "area120": 0.6,
+   "leste": 2.0
+  },
+  "2018-10-13": {
+   "posicao": 220,
+   "de": 1797,
+   "data": "2018-10-15",
+   "rotulo": "15 de outubro de 2018",
+   "janela": [
+    "2018-10-13",
+    "2018-10-15"
+   ],
+   "severidade": 1.47,
+   "maximo": 97.0,
+   "onde": [
+    40.25,
+    -5.75
+   ],
+   "media": 59.0,
+   "area98": 16.5,
+   "area90": 0.7,
+   "area120": 0.0,
+   "leste": 75.0
+  },
+  "2020-01-20": {
+   "posicao": 60,
+   "de": 1797,
+   "data": "2020-01-20",
+   "rotulo": "20 de janeiro de 2020",
+   "janela": [
+    "2020-01-19",
+    "2020-01-21"
+   ],
+   "severidade": 10.85,
+   "maximo": 111.0,
+   "onde": [
+    38.75,
+    -0.25
+   ],
+   "media": 71.0,
+   "area98": 49.0,
+   "area90": 7.3,
+   "area120": 0.0,
+   "leste": 88.0
+  },
+  "2025-03-20": {
+   "posicao": 48,
+   "de": 1797,
+   "data": "2025-03-20",
+   "rotulo": "20 de março de 2025",
+   "janela": [
+    "2025-03-19",
+    "2025-03-21"
+   ],
+   "severidade": 14.83,
+   "maximo": 129.0,
+   "onde": [
+    41.75,
+    -8.75
+   ],
+   "media": 74.0,
+   "area98": 58.3,
+   "area90": 16.6,
+   "area120": 0.5,
+   "leste": 1.0
+  }
+ },
+ "tendencia": {
+  "max": {
+   "media": 0.6,
+   "significativas": 1.5,
+   "subida_sig": 1.5,
+   "descida_sig": 0.0,
+   "peninsula_1979_2025": {
+    "declive": 0.606,
+    "p": 0.3787
+   },
+   "peninsula_1979_2014": {
+    "declive": 0.232,
+    "p": 0.7335
+   }
+  },
+  "d70": {
+   "media": 0.45,
+   "significativas": 13.6,
+   "subida_sig": 13.1,
+   "descida_sig": 0.5,
+   "peninsula_1979_2025": {
+    "declive": 0.449,
+    "p": 0.0814
+   },
+   "peninsula_1979_2014": {
+    "declive": 0.489,
+    "p": 0.2254
+   }
+  },
+  "dias": {
+   "peninsula_1979_2025": {
+    "declive": 0.993,
+    "p": 0.0605
+   },
+   "peninsula_1979_2014": {
+    "declive": 0.951,
+    "p": 0.2335
+   }
+  },
+  "severidade": {
+   "peninsula_1979_2025": {
+    "declive": 2.473,
+    "p": 0.4974
+   },
+   "peninsula_1979_2014": {
+    "declive": 0.956,
+    "p": 0.8595
+   }
+  }
+ },
+ "decadas": {
+  "1970": [
+   91.9,
+   17.0
+  ],
+  "1980": [
+   92.5,
+   12.9
+  ],
+  "1990": [
+   87.5,
+   12.6
+  ],
+  "2000": [
+   90.9,
+   15.3
+  ],
+  "2010": [
+   92.7,
+   15.7
+  ],
+  "2020": [
+   90.9,
+   16.3
+  ]
+ },
+ "anos_maximos": [
+  [
+   2009,
+   268.9,
+   22
+  ],
+  [
+   1989,
+   248.1,
+   19
+  ],
+  [
+   1981,
+   234.2,
+   17
+  ],
+  [
+   2019,
+   233.9,
+   20
+  ],
+  [
+   1997,
+   171.0,
+   14
+  ],
+  [
+   2017,
+   134.0,
+   16
+  ],
+  [
+   2000,
+   126.8,
+   19
+  ],
+  [
+   2014,
+   126.6,
+   19
+  ],
+  [
+   2023,
+   121.1,
+   15
+  ],
+  [
+   2010,
+   119.6,
+   23
+  ]
+ ],
+ "criterio": {
+  "0.05": 28.9,
+  "0.10": 19.5,
+  "0.15": 14.5,
+  "0.20": 11.2,
+  "0.30": 7.2
+ },
+ "nao": {
+  "invernos": [
+   1980,
+   2025
+  ],
+  "n": 46,
+  "r_temporal": -0.31,
+  "r_media": -0.22,
+  "limiar": 0.29,
+  "negativa_sig": 39.4,
+  "positiva_sig": 0.1,
+  "r_oeste": -0.32,
+  "r_leste": 0.01
+ },
+ "lugares": {
+  "Corunha": {
+   "celula": [
+    43.25,
+    -8.5
+   ],
+   "rjmax": 107.0,
+   "rjd70": 24.8,
+   "rjd90": 5.7,
+   "T50": 136.0,
+   "maximo": 135.0,
+   "quando": "23 de janeiro de 2009"
+  },
+  "Porto": {
+   "celula": [
+    41.25,
+    -8.5
+   ],
+   "rjmax": 92.0,
+   "rjd70": 8.1,
+   "rjd90": 0.9,
+   "T50": 117.0,
+   "maximo": 118.0,
+   "quando": "7 de dezembro de 2000"
+  },
+  "Lisboa": {
+   "celula": [
+    38.75,
+    -9.25
+   ],
+   "rjmax": 92.0,
+   "rjd70": 7.8,
+   "rjd90": 0.7,
+   "T50": 117.0,
+   "maximo": 117.0,
+   "quando": "30 de dezembro de 1981"
+  },
+  "Faro": {
+   "celula": [
+    37.25,
+    -8.0
+   ],
+   "rjmax": 91.0,
+   "rjd70": 5.5,
+   "rjd90": 0.6,
+   "T50": 119.0,
+   "maximo": 131.0,
+   "quando": "5 de novembro de 1997"
+  },
+  "Bilbau": {
+   "celula": [
+    43.25,
+    -3.0
+   ],
+   "rjmax": 94.0,
+   "rjd70": 10.6,
+   "rjd90": 1.0,
+   "T50": 118.0,
+   "maximo": 117.0,
+   "quando": "7 de fevereiro de 1996"
+  },
+  "Madrid": {
+   "celula": [
+    40.5,
+    -3.75
+   ],
+   "rjmax": 82.0,
+   "rjd70": 2.9,
+   "rjd90": 0.2,
+   "T50": 112.0,
+   "maximo": 116.0,
+   "quando": "19 de dezembro de 2019"
+  },
+  "Saragoça": {
+   "celula": [
+    41.75,
+    -1.0
+   ],
+   "rjmax": 84.0,
+   "rjd70": 9.7,
+   "rjd90": 0.3,
+   "T50": 106.0,
+   "maximo": 110.0,
+   "quando": "25 de fevereiro de 1989"
+  },
+  "Barcelona": {
+   "celula": [
+    41.5,
+    2.25
+   ],
+   "rjmax": 75.0,
+   "rjd70": 1.5,
+   "rjd90": 0.1,
+   "T50": 96.0,
+   "maximo": 97.0,
+   "quando": "15 de novembro de 2001"
+  },
+  "Figueres": {
+   "celula": [
+    42.25,
+    3.0
+   ],
+   "rjmax": 83.0,
+   "rjd70": 4.1,
+   "rjd90": 0.2,
+   "T50": 96.0,
+   "maximo": 97.0,
+   "quando": "14 de fevereiro de 2005"
+  },
+  "Valência": {
+   "celula": [
+    39.5,
+    -0.5
+   ],
+   "rjmax": 78.0,
+   "rjd70": 2.8,
+   "rjd90": 0.1,
+   "T50": 97.0,
+   "maximo": 99.0,
+   "quando": "25 de fevereiro de 1989"
+  },
+  "Sevilha": {
+   "celula": [
+    37.5,
+    -6.0
+   ],
+   "rjmax": 83.0,
+   "rjd70": 2.2,
+   "rjd90": 0.3,
+   "T50": 110.0,
+   "maximo": 114.0,
+   "quando": "6 de novembro de 1997"
+  },
+  "Tarifa": {
+   "celula": [
+    36.25,
+    -5.5
+   ],
+   "rjmax": 87.0,
+   "rjd70": 6.7,
+   "rjd90": 0.4,
+   "T50": 104.0,
+   "maximo": 103.0,
+   "quando": "19 de janeiro de 2013"
+  },
+  "Palma": {
+   "celula": [
+    39.5,
+    2.75
+   ],
+   "rjmax": 83.0,
+   "rjd70": 4.7,
+   "rjd90": 0.2,
+   "T50": 113.0,
+   "maximo": 126.0,
+   "quando": "11 de novembro de 2001"
+  }
+ },
+ "medidas": [
+  [
+   "2009-01-24",
+   "Estaca de Bares",
+   198,
+   166
+  ],
+  [
+   "2009-12-23",
+   "Dois Portos (Torres Vedras)",
+   142,
+   105
+  ],
+  [
+   "2018-10-13",
+   "Figueira da Foz",
+   176,
+   86
+  ],
+  [
+   "2018-10-13",
+   "Coimbra",
+   122,
+   72
+  ],
+  [
+   "2018-10-13",
+   "Aveiro",
+   120,
+   89
+  ],
+  [
+   "2018-10-13",
+   "Viseu",
+   100,
+   56
+  ],
+  [
+   "2018-10-13",
+   "Lisboa",
+   81,
+   77
+  ],
+  [
+   "2025-03-20",
+   "Cabo da Roca",
+   169,
+   109
+  ],
+  [
+   "2025-03-20",
+   "Foia (Monchique)",
+   159,
+   104
+  ],
+  [
+   "2025-03-20",
+   "Mogadouro",
+   149,
+   70
+  ],
+  [
+   "2025-03-20",
+   "Cabo Carvoeiro",
+   138,
+   107
+  ],
+  [
+   "2025-03-20",
+   "Dois Portos (Torres Vedras)",
+   129,
+   108
+  ],
+  [
+   "2025-03-20",
+   "Viseu",
+   114,
+   100
+  ],
+  [
+   "2025-03-20",
+   "Lisboa (Geofísico)",
+   111,
+   109
+  ],
+  [
+   "2025-03-20",
+   "Beja",
+   99,
+   96
+  ],
+  [
+   "2025-03-20",
+   "Guarda",
+   98,
+   94
+  ],
+  [
+   "2025-03-20",
+   "Coimbra",
+   97,
+   98
+  ],
+  [
+   "2025-03-20",
+   "Aveiro",
+   90,
+   97
+  ],
+  [
+   "2025-03-20",
+   "Porto",
+   88,
+   86
+  ],
+  [
+   "2025-03-20",
+   "Faro",
+   88,
+   95
+  ],
+  [
+   "2025-03-20",
+   "Castelo Branco",
+   83,
+   82
+  ],
+  [
+   "2025-03-20",
+   "Portalegre",
+   82,
+   89
+  ],
+  [
+   "2025-03-20",
+   "Bragança",
+   79,
+   73
+  ]
+ ],
+ "mecanismos": {
+  "dias": {
+   "todos": 680,
+   "oeste": 550,
+   "leste": 130
+  },
+  "meses": {
+   "todos": [
+    15.7,
+    16.9,
+    14.9,
+    8.1,
+    1.9,
+    0.9,
+    0.3,
+    0.1,
+    1.9,
+    11.6,
+    11.2,
+    16.5
+   ],
+   "oeste": [
+    15.3,
+    15.8,
+    13.1,
+    8.7,
+    1.8,
+    0.9,
+    0.2,
+    0.2,
+    2.4,
+    13.3,
+    11.8,
+    16.5
+   ],
+   "leste": [
+    17.7,
+    21.5,
+    22.3,
+    5.4,
+    2.3,
+    0.8,
+    0.8,
+    0.0,
+    0.0,
+    4.6,
+    8.5,
+    16.2
+   ]
+  },
+  "tipos": {
+   "todos": {
+    "normal": [
+     30.7,
+     10.8,
+     6.9,
+     6.2,
+     8.1,
+     4.8,
+     2.2,
+     5.0,
+     8.1,
+     8.5,
+     8.7
+    ],
+    "temporal": [
+     2.5,
+     15.7,
+     7.6,
+     1.9,
+     0.5,
+     0.8,
+     1.9,
+     16.0,
+     28.7,
+     24.3,
+     0.0
+    ]
+   },
+   "oeste": {
+    "normal": [
+     30.6,
+     10.9,
+     6.8,
+     6.2,
+     8.1,
+     4.7,
+     2.3,
+     5.0,
+     8.1,
+     8.5,
+     8.9
+    ],
+    "temporal": [
+     1.4,
+     18.4,
+     1.5,
+     0.9,
+     0.4,
+     1.0,
+     2.4,
+     19.8,
+     34.5,
+     19.8,
+     0.0
+    ]
+   },
+   "leste": {
+    "normal": [
+     31.1,
+     10.6,
+     7.2,
+     6.4,
+     8.2,
+     5.0,
+     2.2,
+     4.7,
+     8.1,
+     8.5,
+     7.8
+    ],
+    "temporal": [
+     7.3,
+     4.6,
+     33.5,
+     6.2,
+     1.2,
+     0.0,
+     0.0,
+     0.0,
+     3.8,
+     43.5,
+     0.0
+    ]
+   }
+  }
+ },
+ "trajetorias": {
+  "n": 120,
+  "anos": [
+   1979,
+   2021
+  ],
+  "ate": {
+   "500": 9,
+   "1000": 28,
+   "1500": 78
+  },
+  "proximas": [
+   {
+    "data": "2010-02-27",
+    "rotulo": "27 de fevereiro de 2010",
+    "distancia": 10,
+    "pmin": 968,
+    "pressao_perto": 969
+   },
+   {
+    "data": "2009-01-24",
+    "rotulo": "24 de janeiro de 2009",
+    "distancia": 230,
+    "pmin": 965,
+    "pressao_perto": 978
+   },
+   {
+    "data": "1990-02-03",
+    "rotulo": "3 de fevereiro de 1990",
+    "distancia": 270,
+    "pmin": 988,
+    "pressao_perto": 995
+   },
+   {
+    "data": "1987-10-15",
+    "rotulo": "15 de outubro de 1987",
+    "distancia": 280,
+    "pmin": 953,
+    "pressao_perto": 963
+   },
+   {
+    "data": "1995-10-24",
+    "rotulo": "24 de outubro de 1995",
+    "distancia": 430,
+    "pmin": 963,
+    "pressao_perto": 987
+   },
+   {
+    "data": "1999-12-27",
+    "rotulo": "27 de dezembro de 1999",
+    "distancia": 430,
+    "pmin": 965,
+    "pressao_perto": 974
+   },
+   {
+    "data": "1979-12-27",
+    "rotulo": "27 de dezembro de 1979",
+    "distancia": 440,
+    "pmin": 988,
+    "pressao_perto": 988
+   },
+   {
+    "data": "2017-10-15",
+    "rotulo": "15 de outubro de 2017",
+    "distancia": 480,
+    "pmin": 963,
+    "pressao_perto": 975
+   },
+   {
+    "data": "2020-10-03",
+    "rotulo": "3 de outubro de 2020",
+    "distancia": 490,
+    "pmin": 970,
+    "pressao_perto": 980
+   },
+   {
+    "data": "1993-01-13",
+    "rotulo": "13 de janeiro de 1993",
+    "distancia": 530,
+    "pmin": 971,
+    "pressao_perto": 995
+   },
+   {
+    "data": "1999-12-26",
+    "rotulo": "26 de dezembro de 1999",
+    "distancia": 550,
+    "pmin": 970,
+    "pressao_perto": 984
+   },
+   {
+    "data": "1989-10-27",
+    "rotulo": "27 de outubro de 1989",
+    "distancia": 620,
+    "pmin": 972,
+    "pressao_perto": 999
+   },
+   {
+    "data": "2013-10-27",
+    "rotulo": "27 de outubro de 2013",
+    "distancia": 630,
+    "pmin": 967,
+    "pressao_perto": 988
+   },
+   {
+    "data": "1989-10-20",
+    "rotulo": "20 de outubro de 1989",
+    "distancia": 710,
+    "pmin": 961,
+    "pressao_perto": 984
+   },
+   {
+    "data": "1998-01-04",
+    "rotulo": "4 de janeiro de 1998",
+    "distancia": 750,
+    "pmin": 964,
+    "pressao_perto": 965
+   },
+   {
+    "data": "1997-12-24",
+    "rotulo": "24 de dezembro de 1997",
+    "distancia": 780,
+    "pmin": 968,
+    "pressao_perto": 988
+   },
+   {
+    "data": "2002-02-25",
+    "rotulo": "25 de fevereiro de 2002",
+    "distancia": 810,
+    "pmin": 964,
+    "pressao_perto": 985
+   },
+   {
+    "data": "2007-12-10",
+    "rotulo": "10 de dezembro de 2007",
+    "distancia": 810,
+    "pmin": 964,
+    "pressao_perto": 1004
+   },
+   {
+    "data": "2000-10-30",
+    "rotulo": "30 de outubro de 2000",
+    "distancia": 820,
+    "pmin": 944,
+    "pressao_perto": 982
+   },
+   {
+    "data": "2013-12-11",
+    "rotulo": "11 de dezembro de 2013",
+    "distancia": 840,
+    "pmin": 972,
+    "pressao_perto": 995
+   },
+   {
+    "data": "1990-02-01",
+    "rotulo": "1 de fevereiro de 1990",
+    "distancia": 860,
+    "pmin": 948,
+    "pressao_perto": 958
+   },
+   {
+    "data": "1994-12-08",
+    "rotulo": "8 de dezembro de 1994",
+    "distancia": 910,
+    "pmin": 954,
+    "pressao_perto": 976
+   },
+   {
+    "data": "2014-02-12",
+    "rotulo": "12 de fevereiro de 2014",
+    "distancia": 920,
+    "pmin": 954,
+    "pressao_perto": 954
+   },
+   {
+    "data": "2020-10-30",
+    "rotulo": "30 de outubro de 2020",
+    "distancia": 920,
+    "pmin": 956,
+    "pressao_perto": 986
+   },
+   {
+    "data": "1995-01-17",
+    "rotulo": "17 de janeiro de 1995",
+    "distancia": 930,
+    "pmin": 942,
+    "pressao_perto": 950
+   },
+   {
+    "data": "1990-01-25",
+    "rotulo": "25 de janeiro de 1990",
+    "distancia": 950,
+    "pmin": 950,
+    "pressao_perto": 957
+   },
+   {
+    "data": "2002-10-26",
+    "rotulo": "26 de outubro de 2002",
+    "distancia": 1000,
+    "pmin": 973,
+    "pressao_perto": 981
+   },
+   {
+    "data": "2005-01-07",
+    "rotulo": "7 de janeiro de 2005",
+    "distancia": 1000,
+    "pmin": 961,
+    "pressao_perto": 986
+   }
+  ],
+  "temporais_catalogo": 44,
+  "temporais_com_trajetoria": [
+   [
+    5,
+    "2009-01-24",
+    228
+   ],
+   [
+    7,
+    "2010-02-26",
+    7
+   ],
+   [
+    15,
+    "2013-12-25",
+    1192
+   ],
+   [
+    20,
+    "1987-10-15",
+    285
+   ]
+  ]
+ }
+}
